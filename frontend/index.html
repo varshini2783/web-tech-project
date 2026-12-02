@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#171923" />
+    <meta name="description" content="GuildMe is a responsive community platform for organized, real-time conversations." />
+    <title>GuildMe — Community Platform</title>
+  </head>
+  <body class="booting">
+    <div id="root">
+      <main class="boot-message">
+        <h1>Start GuildMe with Vite</h1>
+        <p>VS Code's <strong>Go Live</strong> serves files without compiling this React app.</p>
+        <p>Open a terminal in <code>GuildMe\frontend</code> and run:</p>
+        <pre><code>npm install
+npm run dev</code></pre>
+        <p>Then open the local address printed in the terminal (usually <code>http://localhost:5173</code>).</p>
+      </main>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+    <style>
+      body.booting { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #171923; color: #ececf4; font: 16px system-ui, sans-serif; }
+      .boot-message { max-width: 560px; margin: 24px; padding: 32px; border: 1px solid #34384e; border-radius: 16px; background: #222536; line-height: 1.6; }
+      .boot-message h1 { margin-top: 0; }
+      .boot-message code { color: #c1c2ff; }
+      .boot-message pre { padding: 14px; border-radius: 8px; background: #171a27; overflow-x: auto; }
+    </style>
+  </body>
+</html>
