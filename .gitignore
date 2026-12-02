@@ -5,3 +5,4 @@ dist/
 !.env.example
 .DS_Store
 /docs/case-study-discord/
+/docs/screenshots/GitHub_README.png
